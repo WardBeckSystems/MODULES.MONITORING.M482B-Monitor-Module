@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M482B/M482B.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M482B-Monitor-Module/PINOUTS/M482B.rto144.json",
   "Modules/MONITORING/M482B/MANUALS/1982 - M482B - Monitor Module.pdf",
   "Modules/MONITORING/M482B/MANUALS/1982 - M482B - P05 - 2-2.jpg"
  ],
@@ -33,6 +33,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M482B.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M482B-Monitor-Module/PINOUTS/M482B.pins.json"
  }
 }
